@@ -1,0 +1,91 @@
+.container {
+  padding: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.productTitle {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2a2a2a;
+}
+
+.productInfo p {
+  margin: 4px 0;
+  color: #5a5a5a;
+}
+
+.productImage {
+  max-width: 420px;
+  height: auto;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.productDescription {
+  margin-top: 16px;
+  color: #5a5a5a;
+}
+
+.orderSection {
+  margin-top: 24px;
+}
+
+.orderTitle {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.formGrid {
+  display: grid;
+  gap: 12px;
+  max-width: 460px;
+}
+
+.formGrid label {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  color: #2a2a2a;
+}
+
+.formGrid input,
+.formGrid textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.formGrid input[type="checkbox"] {
+  width: auto;
+  margin-top: 0;
+}
+
+.submitButton {
+  padding: 10px 16px;
+  cursor: pointer;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.submitButton:hover {
+  background-color: #005bb5;
+}
+
+.quickLink a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+.quickLink a:hover {
+  text-decoration: underline;
+}
